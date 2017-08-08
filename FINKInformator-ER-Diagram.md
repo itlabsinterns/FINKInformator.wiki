@@ -1,0 +1,1 @@
+<a href="https://ibb.co/itFXcF"><img src="https://preview.ibb.co/dkc0Wa/FINKInformator_ER_Diagram.png" alt="FINKInformator_ER_Diagram" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>lossless image upload</a><br />
