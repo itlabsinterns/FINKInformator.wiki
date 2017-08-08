@@ -1,1 +1,1 @@
-![Class Diagram](https://ibb.co/dD0CBa)
+<a href="https://ibb.co/dD0CBa"><img src="https://preview.ibb.co/fmbkWa/Class_Diagram_FINKINFORMATOR.png" alt="Class_Diagram_FINKINFORMATOR" border="0"></a>
