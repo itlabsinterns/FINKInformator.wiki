@@ -1,0 +1,1 @@
+<a href="https://ibb.co/ggrBNF"><img src="https://preview.ibb.co/e0YfGa/Finki_Informator_Class_Diagramv2.jpg" alt="Finki_Informator_Class_Diagramv2" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>best free image hosting</a><br />
