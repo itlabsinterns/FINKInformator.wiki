@@ -1,1 +1,1 @@
-<a href="https://ibb.co/jum8jv"><img src="https://preview.ibb.co/fJiAxF/FINKInformator_ER_Diagram.png" alt="FINKInformator_ER_Diagram" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free gif hosting</a><br />
+<a href="https://ibb.co/eb7bNF"><img src="https://preview.ibb.co/cBE1pv/FINKInformator_ER_v2.png" alt="FINKInformator_ER_v2" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free image hosting for ebay</a><br />
